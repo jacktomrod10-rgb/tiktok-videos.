@@ -1,0 +1,20 @@
+# Sources: How a flask keeps drinks hot AND cold (episode 12, 29 Nov 2026)
+
+| Claim in the video | Source(s) |
+| --- | --- |
+| A vacuum flask is a bottle inside a bottle with the air removed from the gap between the walls | Royal Institution (owns Dewar's original): "glass flasks fitted one inside the other and sealed at the neck with a partial vacuum between them" https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask · Explain that Stuff: "two layers of glass with a vacuum in between" https://www.explainthatstuff.com/vacuumflasks.html |
+| With no air, heat has almost nothing to travel through (the vacuum stops conduction and convection across the gap) | HowStuffWorks: "Without atoms you eliminate conduction and convection completely" https://home.howstuffworks.com/thermos2.htm · Explain that Stuff: "The vacuum prevents conduction" https://www.explainthatstuff.com/vacuumflasks.html |
+| It works both ways: keeps hot drinks hot and cold drinks cold; the flask can't tell which it holds | Explain that Stuff: "If heat can't escape from a vacuum flask, it follows that heat can't penetrate into a flask from outside either" · HowStuffWorks: "Does the thermos know whether the fluid inside it is hot or cold? No." |
+| Heat travels three ways: touch (conduction), moving air (convection), infrared (radiation) | Schoolphysics https://www.schoolphysics.co.uk/age11-14/Heat%20energy/Transfer%20of%20heat%20energy/text/Vacuum_flask/index.html · Explain that Stuff (infrared crosses empty space) |
+| Shiny, mirror-like walls bounce most of the infrared straight back in | HowStuffWorks: "The glass is silvered (like a mirror) to reduce infrared radiation" · Explain that Stuff: the reflective lining "reflects it straight back in again" · Royal Institution: Dewar's flask had "a silvered coating" |
+| The weak spot is the lid: most of the heat that does escape goes through the stopper | Explain that Stuff: "Some heat still escapes (or gets in) eventually, mostly through the stopper" · HowStuffWorks: "The big one is the cap" |
+| James Dewar, a Scottish scientist, invented it in 1892 to keep liquefied gases very cold | Royal Institution: "Created in 1892 to hold liquefied gases at extremely low temperatures" · Linda Hall Library: "James Dewar, a Scottish physicist and chemist ... in 1892, when he invented the vacuum flask" https://www.lindahall.org/about/news/scientist-of-the-day/james-dewar |
+| Dewar never patented it | Royal Institution: "Dewar never patented his invention of the flask" · Linda Hall Library: "Dewar never patented his flask" |
+| Two German glassblowers patented it and in 1904 named it Thermos | Royal Institution: "two German glassblowers"; "patented and renamed for industrial use in 1904 by the Thermos company" · German Patent and Trademark Office (DPMA) poster: Reinhold Burger filed the patent in 1903 (No. 170057) and registered "Thermos" as a word mark in 1904 https://www.dpma.de/docs/postergalerieneu/13_thermosflasche_web.pdf |
+| The name comes from the Greek word for heat | Thermos (company history): "'Thermos' derived from the Greek word thérmē meaning heat" https://thermos.com/pages/history |
+| Lab vacuum flasks are called Dewars | Linda Hall Library: "in their laboratory form came to be called Dewar flasks" · Purdue University chemistry safety: liquid nitrogen vessels "are frequently referred to as 'Dewars'" https://www.chem.purdue.edu/chemsafety/chem/liquid-nitrogen |
+| Dewars hold liquid nitrogen, which boils at −196 °C | University of Utah IBC: "it boils at -196°C"; "Dewar storage vessels are vacuum-jacketed tanks" https://ibc.utah.edu/library/liquid-nitrogen-storage.php · Purdue (above) |
+
+Dropped (couldn't verify to the standard): that Dewar later sued Thermos; that the two walls touch only at the neck (one source only); the sealed evacuation hole on the bottom of steel flasks.
+
+Analytics log applied (read 29 Nov): over 40 s with an A, B or C ask; payoff on screen with a text hook in the first second; follow ask by the 10-second mark, done as on-screen text only, because Cat's eyes' spoken follow line (12–14 s) coincided with its biggest drop.
