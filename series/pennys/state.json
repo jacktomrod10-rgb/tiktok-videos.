@@ -3,20 +3,21 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 6,
+ "day": 7,
  "fund": 233.0,
  "stats": {
-  "happiness": 60,
+  "happiness": 55,
   "house": 65
  },
  "characters": {
   "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls",
   "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan",
-  "ellie": "15, glued to her phone, purple hoodie, long dark hair; her best friend's birthday concert is next Saturday (£45 ticket)",
+  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None",
   "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; plays the kangaroo in his school play (kangaroo-ear costume)",
   "crumbs": "the dog, has eaten three TV remotes this year",
   "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far",
-  "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)"
+  "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
+  "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets"
  },
  "episodes": [
   {
@@ -121,10 +122,29 @@
     "C": "Sponsored no-phone week: the street chat pays for the ticket, but only if Ellie lasts 7 days; fail = no concert"
    },
    "post_uuid": "-4770085757316677264",
+   "tiktok_video_id": "7713207614989012247",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "C": 2
+   },
+   "winner": "C",
+   "posted": "2026-11-28T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 7,
+   "summary": "Vote C (2-0-0): sponsored no-phone week. Sue locked Ellie's phone in the holiday jar; Ellie: 'Goodbye. I'll never forget you.' Sue posted it in the street chat: 31 neighbours pledged £90 (Bev £5, No. 14 £10, No. 40 £3, +28 more): £45 for the concert ticket, £45 for the holiday jar, paid only if she lasts all 7 days (Day 7 to Day 13, concert Saturday). Hour 1 of 168: Ellie looked up for the first time in years: 'Dad, have you always had a moustache?' Dave: 'Since 1999, love.' Alfie: 'Mum! Ellie's talking to the toaster!' Ellie: 'It's a really good listener, actually.' Fund stays £233.00 (+£45 pending). Happiness 60->55, house stays 65. New problem: Ellie is so bored she'll do anything; how does she spend day one? Alfie: 'If it's B, I'm wearing my kangaroo ears!'",
+   "options": {
+    "A": "Help Dad's repair round on his day off: +£30 a job, Dave's day off gone (tired, happiness down)",
+    "B": "Hot chocolate stall with Alfie: £1 a cup, -£12 supplies, might flop; Alfie wears his kangaroo ears",
+    "C": "Babysit the twins at No. 22: +£25, but their house is full of tablets (temptation: could break the no-phone week)"
+   },
+   "post_uuid": "5485152808118011164",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-11-28T13:00 Europe/London"
+   "posted": "2026-11-29T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -157,6 +177,20 @@
   "Viewers' write-in ideas can change the story (Day 6: 'go after the play' won back £100)",
   "Dave cries at school plays: 'It's the washing powder'",
   "Sue posts everything in the street chat (Alfie's kangaroo video: 94 views)",
-  "Ellie: 'If I miss it, I literally don't exist'"
- ]
+  "Ellie: 'If I miss it, I literally don't exist'",
+  "Ellie's phone is locked in the holiday jar for the no-phone week (NO PHONE: DAY X/7 badge in the top bar)",
+  "Ellie only just noticed Dave's moustache ('Since 1999, love')",
+  "Ellie talks to the toaster: 'It's a really good listener, actually'",
+  "No-phone week counted in hours: hour 1 of 168"
+ ],
+ "no_phone_week": {
+  "start_day": 7,
+  "end_day": 13,
+  "pledged": 90,
+  "sponsors": 31,
+  "to_ticket": 45,
+  "to_jar": 45,
+  "rule": "neighbours pay only if Ellie lasts all 7 days; if she fails, no concert and no £45 for the jar",
+  "status": "in progress (day 1 of 7 shown in the Day 7 episode)"
+ }
 }
