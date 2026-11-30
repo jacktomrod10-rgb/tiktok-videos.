@@ -3,21 +3,21 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 7,
- "fund": 233.0,
+ "day": 8,
+ "fund": 313.0,
  "stats": {
-  "happiness": 55,
+  "happiness": 50,
   "house": 65
  },
  "characters": {
   "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls",
   "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan",
-  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None",
+  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None. Turned out handy as Dad's assistant: reads the manual (Dave never does)",
   "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; plays the kangaroo in his school play (kangaroo-ear costume)",
   "crumbs": "the dog, has eaten three TV remotes this year",
   "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far",
   "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
-  "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets"
+  "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8)"
  },
  "episodes": [
   {
@@ -141,10 +141,29 @@
     "C": "Babysit the twins at No. 22: +£25, but their house is full of tablets (temptation: could break the no-phone week)"
    },
    "post_uuid": "5485152808118011164",
+   "tiktok_video_id": "7713578335682497814",
+   "votes": {
+    "A": 2,
+    "B": 0,
+    "C": 0
+   },
+   "winner": "A",
+   "posted": "2026-11-29T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 8,
+   "summary": "Vote A (2-0-0): Ellie spent no-phone day one as Dad's assistant on his repair round (his day off). Cold open, no vote recap: 'No phone, and Ellie's first job as Dad's assistant is a house full of tablets' (the twins at No. 22, 9 tablets on screen; their machine broke again). Ellie: 'Dad, does a tablet count as a phone? Asking for a friend.' Dave: 'Yes. Spanner, please.' She touched 0 screens, then read the manual; Dave: 'Manuals are for quitters.' Filter held 2 socks and a toy dinosaur; fixed in 2 minutes. 4 houses (22, 27, 33, 40); No. 40 was just unplugged again (no charge). 3 paid jobs x £30 = £90, minus £10 parts: +£80, fund £233.00 -> £313.00 (+£45 still pending if Ellie lasts the week). Home, oil on her cheek, Ellie: 'Thanks, Dad. That was actually fun.' Alfie: 'Mum! Ellie's broken! She said thanks!' No-phone day 1/7 survived. Happiness 55->50 (Dave worn out), house stays 65. New problem: Sue: the street chat's Christmas lights contest, best-lit house wins £100, judging tomorrow night. Dave: 'Our lights are in a knot the size of Skegness.' Alfie: 'Pick B! I'll make a glowing kangaroo!'",
+   "options": {
+    "A": "Go all out: -£40 of new lights, best shot at the £100 prize (judged tomorrow night)",
+    "B": "Homemade lights, Alfie in charge: free, might flop (lower chance); Alfie wants a glowing kangaroo",
+    "C": "Skip the contest, sell hot chocolate to the crowds who come to look: £1 a cup, -£12 supplies, no prize"
+   },
+   "post_uuid": "-184483396096472608",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-11-29T13:00 Europe/London"
+   "posted": "2026-11-30T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -181,7 +200,13 @@
   "Ellie's phone is locked in the holiday jar for the no-phone week (NO PHONE: DAY X/7 badge in the top bar)",
   "Ellie only just noticed Dave's moustache ('Since 1999, love')",
   "Ellie talks to the toaster: 'It's a really good listener, actually'",
-  "No-phone week counted in hours: hour 1 of 168"
+  "No-phone week counted in hours: hour 1 of 168",
+  "No. 40's machine was unplugged AGAIN on Day 8",
+  "Ellie: 'Does a tablet count as a phone? Asking for a friend.' Dave: 'Yes. Spanner, please.'",
+  "Dave: 'Manuals are for quitters' (Ellie reads them)",
+  "Alfie: 'Ellie's broken! She said thanks!'",
+  "Dave's Christmas lights: a knot the size of Skegness",
+  "Alfie wants a glowing kangaroo made of fairy lights"
  ],
  "no_phone_week": {
   "start_day": 7,
@@ -191,6 +216,12 @@
   "to_ticket": 45,
   "to_jar": 45,
   "rule": "neighbours pay only if Ellie lasts all 7 days; if she fails, no concert and no £45 for the jar",
-  "status": "in progress (day 1 of 7 shown in the Day 7 episode)"
+  "status": "in progress: day 1 of 7 survived (shown in Day 8); Day 8 HUD badge says NO PHONE, DAY 2/7"
+ },
+ "christmas_lights_contest": {
+  "prize": 100,
+  "announced_day": 8,
+  "judging": "the night after Day 8 (resolve in Day 9)",
+  "source": "street chat (94 people)"
  }
 }
