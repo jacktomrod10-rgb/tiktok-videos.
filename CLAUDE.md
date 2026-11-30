@@ -28,7 +28,7 @@ analytics log shows it.
 | Public file URL | `https://raw.githubusercontent.com/jacktomrod10-rgb/tiktok-videos./main/videos/<file>.mp4` |
 | Metricool | brand/blogId `8305380`, timezone `Europe/London`, TikTok account linked (jackrodgers102) |
 | Metricool plan | **Starter (paid) since 24 Nov 2026**: no monthly post cap (Metricool's fair-use policy applies). Before that: Free, 20 posts a month |
-| Post time | **19:00 Europe/London** (morning run), same day as the run (if it's already within 30 min of the slot or past it, use one hour from now). The **16:00** second run (added 24 Nov 2026) was **paused on 25 Nov 2026** by the owner: the four short videos of 24 Nov got 3–4 views each (not shown on For You), and fewer posts rules out posting volume as the cause. Only the owner turns it back on |
+| Post times | **Two explainers a day** (owner, 30 Nov 2026): **07:00** and **19:00 Europe/London**. The **morning run** (09:43, "Daily TikTok video") makes the **19:00** video, same day as the run (if it's already within 30 min of the slot or past it, use one hour from now). The **midday run** (12:17, "Daily TikTok video (7am explainer)") makes the **next morning's 07:00** video. Before scheduling, each run checks Metricool for a post already in its slot and stops if one is there, so a slot never gets two. History: a 16:00 second run (24 Nov) was paused on 25 Nov after the four short videos of 24 Nov got 3–4 views each; the owner asked for two a day again on 30 Nov |
 | Posting route | **Metricool only.** The Chrome / TikTok Studio route is retired (24 Nov 2026): the format tests posted that way showed 0 views after several hours. Don't use it unless the owner asks |
 | Voice | Kokoro `bm_george` (British male, chosen by the owner), set in `studio/kit.py` |
 | Stats (optional) | Windsor connector `tiktok_organic`, account `_000od0_ziCgbX4rS4Lw3KlPBn_Doym-UYGw` (read-only) |
@@ -80,7 +80,7 @@ analytics log shows it.
     ```json
     {"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
      "media": ["<raw URL>"], "mediaAltText": [], "providers": [{"network": "tiktok"}],
-     "publicationDate": {"dateTime": "<YYYY-MM-DD>T19:00:00", "timezone": "Europe/London"},
+     "publicationDate": {"dateTime": "<YYYY-MM-DD>T19:00:00 (7am run: <next day>T07:00:00)", "timezone": "Europe/London"},
      "shortener": false, "smartLinkData": {"ids": []}, "videoCoverMilliseconds": 1500,
      "text": "<hook sentence>. <question for comments>? #howitworks #everydaygenius #<topic> #<topic> #learnontiktok · AI voiceover",
      "tiktokData": {"disableComment": false, "disableDuet": false, "disableStitch": false,
@@ -95,14 +95,14 @@ analytics log shows it.
       20-a-month count any more. If Metricool returns a plan or post-limit error, the plan may have lapsed: don't
       retry, and tell the owner.
 11. **Log it.** Tick the topic in `topics.md` with the date, episode number and Metricool `uuid`. Commit and push.
-12. **Tell the owner.** `SendUserMessage`: the title, "posts at 19:00", the Metricool `plannerUrl`, and a note
+12. **Tell the owner.** `SendUserMessage`: the title, the post time ("posts at 19:00", or "posts at 07:00 tomorrow"), the Metricool `plannerUrl`, and a note
     that they can delete it there before then if they don't like it. Then `SendUserFile` the mp4.
     If anything failed, post nothing broken: send one message saying what failed and what's needed.
 
 ## The Pennys (second series on this account)
 
 A separate daily run makes the interactive family series at 13:00; its instructions are in
-`series/pennys/SERIES.md`. The explainer posts at 19:00, so the two don't clash. Don't edit `series/` from
+`series/pennys/SERIES.md`. The explainers post at 07:00 and 19:00, so they don't clash. Don't edit `series/` from
 the explainer run.
 
 ## Content rules
