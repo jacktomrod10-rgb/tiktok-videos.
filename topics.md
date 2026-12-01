@@ -19,7 +19,7 @@ Take the first unticked topic. When it's scheduled, tick it like this:
 - [x] vacuum-flask — How a flask keeps drinks hot AND cold  (2026-11-29 · #12 · uuid -852570371931881115, long 75 s, 19:00 post; follow ask on screen only at 8–13 s, no spoken follow line)
 - [x] manholes — Why manhole covers are round  (2026-11-30 · #13 · uuid 806207143552764443, long 68 s, 19:00 post; follow ask on screen only at 8–12 s; A/B/C ask: shape of the covers on your street)
 - [x] gps — How your phone knows where you are (satellite timing)  (2026-12-01 07:00 · #14 · uuid -5914065816434684665, long 67 s, made 30 Nov; first 7am slot; follow ask on screen only at 8–12.5 s; A/B/C ask: what do you trust somewhere new)
-- [ ] toilet-siphon — How a toilet flush actually works (the siphon)
+- [x] toilet-siphon — How a toilet flush actually works (the siphon)  (2026-12-01 · #15 · uuid 6909363090331880692, long 73 s, 19:00 post; bucket fast vs slow from 3.3 s; follow ask on screen at about 8–11.5 s plus spoken last line; A/B/C ask: where's the lid when you flush)
 - [ ] ice-floats — Why ice floats, and why it matters for every lake
 - [ ] contactless — How contactless payment works in under a second
 - [ ] pen-lid-hole — Why pen lids have a hole in the top
