@@ -3,21 +3,22 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 9,
+ "day": 10,
  "fund": 373.0,
  "stats": {
-  "happiness": 60,
-  "house": 70
+  "happiness": 70,
+  "house": 55
  },
  "characters": {
-  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10 is the anniversary, a Wednesday)",
-  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan",
+  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual",
+  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast",
   "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None. Turned out handy as Dad's assistant: reads the manual (Dave never does)",
-  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; plays the kangaroo in his school play (kangaroo-ear costume)",
+  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; plays the kangaroo in his school play (kangaroo-ear costume); waiter at Café Kangaroo (Day 10); his costume is now stuck in the broken washing machine, so draw him without the ears until it's out",
   "crumbs": "the dog, has eaten three TV remotes this year",
   "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far; judged the street's Christmas lights contest (Day 9, clipboard)",
   "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
-  "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8); runners-up in the lights contest with 9 glowing tablets in the window (Day 9)"
+  "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8); runners-up in the lights contest with 9 glowing tablets in the window (Day 9)",
+  "washing_machine": "the Pennys' own front-loader: died on Day 10 (display ERR) after Alfie loaded the tablecloth, 12 tea towels and his kangaroo costume at once; it spun 'like a helicopter'; everything is still inside; vote resolves in Day 11"
  },
  "episodes": [
   {
@@ -179,10 +180,29 @@
     "C": "The kids plan a surprise: free, total chaos (could go either way)"
    },
    "post_uuid": "6025814555588379897",
+   "tiktok_video_id": "7714320725762493718",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "C": 2
+   },
+   "winner": "C",
+   "posted": "2026-12-01T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 10,
+   "summary": "Vote C (2-0-0): the kids' anniversary surprise, Café Kangaroo, a posh restaurant in the living room (bunting, candles, checked tablecloth). Cold open, no vote recap: 'Ten minutes till Mum's anniversary surprise, and Crumbs has just eaten the dinner.' Ellie (no phone) cooked 4 sausages from an actual recipe book; Crumbs ate all 4. Dave: 'Don't panic. I know one recipe off by heart.' Alfie: 'Is it beans on toast?' Dave: 'It's beans on toast.' Alfie, in kangaroo ears, waited tables hopping: 'Welcome to Café Kangaroo! Tonight's special is beans!' (beans flew onto the ceiling). Sue: 'Beans on toast? That's what you made me on our first date!' Dave: 'I remembered that. Just not the date.' Cost £0: fund stays £373.00 (+£45 still pending if Ellie lasts the week). Happiness 60->70, house 70->55 (beans on the ceiling). No-phone day 3/7 survived (HUD badge DAY 4/7). New problem: Alfie tidied up: tablecloth, 12 tea towels and his kangaroo costume in the washing machine at once. Alfie: 'Is it meant to sound like a helicopter?' It died (ERR). Dave: 'It's dead. Ellie, fetch the manual.' Ellie pitches C: 'I'll carry the bags. I've got nothing else to hold.'",
+   "options": {
+    "A": "Dave fixes it: -£20 of parts, but only if it's not the motor (risky)",
+    "B": "Brand new washing machine: -£250, sorted tonight",
+    "C": "Launderette all week: £5 a load, Ellie carries the bags (the high-street launderette where Dave fixed 5 machines on Day 6)"
+   },
+   "post_uuid": "-2365631581920211603",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-12-01T13:00 Europe/London"
+   "posted": "2026-12-02T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -230,7 +250,14 @@
   "Dave: 'Manuals are for... actually, press it.' (Ellie's manual saved the day again)",
   "The Pennys' house won the street's best-lit house (£100); Alfie's glowing kangaroo wears the winner's rosette ('He's famous!')",
   "Dave forgot their wedding anniversary: 'Er... Wednesday?'; Ellie: 'I haven't got a phone, and even I knew.'",
-  "Dave's speciality: beans on toast"
+  "Dave's speciality: beans on toast",
+  "Café Kangaroo: the kids' living-room restaurant (Day 10), Alfie the hopping waiter in kangaroo ears",
+  "Crumbs ate the anniversary dinner: 4 sausages out of 4",
+  "Beans on toast was Dave and Sue's first-date meal; Dave: 'I remembered that. Just not the date.'",
+  "There are beans on the ceiling (since Day 10)",
+  "Alfie's tidy-up killed the washing machine: 'Is it meant to sound like a helicopter?'",
+  "Dave, the washing-machine man, asked for the manual: 'Ellie, fetch the manual.'",
+  "Ellie with no phone: 'I've got nothing else to hold.'"
  ],
  "no_phone_week": {
   "start_day": 7,
@@ -240,7 +267,7 @@
   "to_ticket": 45,
   "to_jar": 45,
   "rule": "neighbours pay only if Ellie lasts all 7 days; if she fails, no concert and no £45 for the jar",
-  "status": "in progress: day 2 of 7 survived (shown in Day 9); Day 9 HUD badge says NO PHONE, DAY 3/7"
+  "status": "in progress: day 3 of 7 survived (shown in Day 10); Day 10 HUD badge says NO PHONE, DAY 4/7"
  },
  "christmas_lights_contest": {
   "prize": 100,
@@ -252,6 +279,12 @@
  "anniversary": {
   "announced_day": 9,
   "date": "Day 10 (Wednesday)",
-  "vote": "how Dave makes it up to Sue (resolve in Day 10)"
+  "vote": "how Dave makes it up to Sue (resolve in Day 10)",
+  "result": "Day 10: vote C (kids' surprise), Café Kangaroo; Crumbs ate the sausages, Dave saved it with beans on toast, their first-date meal; £0, happiness +10, house -15"
+ },
+ "washing_machine_vote": {
+  "announced_day": 10,
+  "resolve_in": "Day 11",
+  "options": "A fix it (-£20 if not the motor), B new one (-£250), C launderette (£5 a load all week)"
  }
 }
