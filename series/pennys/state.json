@@ -3,22 +3,22 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 10,
- "fund": 373.0,
+ "day": 11,
+ "fund": 353.0,
  "stats": {
-  "happiness": 70,
-  "house": 55
+  "happiness": 75,
+  "house": 60
  },
  "characters": {
   "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual",
-  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast",
+  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast; logged Dave's leftover screw in her spreadsheet (Day 11)",
   "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None. Turned out handy as Dad's assistant: reads the manual (Dave never does)",
-  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; plays the kangaroo in his school play (kangaroo-ear costume); waiter at Café Kangaroo (Day 10); his costume is now stuck in the broken washing machine, so draw him without the ears until it's out",
-  "crumbs": "the dog, has eaten three TV remotes this year",
+  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; played the kangaroo in his school play (Day 6); waiter at Café Kangaroo (Day 10); his kangaroo costume shrank in the hot wash (Day 11) and now fits Crumbs, so draw Alfie without the kangaroo ears from now on",
+  "crumbs": "the dog, has eaten three TV remotes this year; since Day 11 he wears Alfie's shrunk kangaroo costume (the 'kanga-dog': tall kangaroo ears, a pouch on his chest); Sue posted him in the street chat",
   "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far; judged the street's Christmas lights contest (Day 9, clipboard)",
   "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
   "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8); runners-up in the lights contest with 9 glowing tablets in the window (Day 9)",
-  "washing_machine": "the Pennys' own front-loader: died on Day 10 (display ERR) after Alfie loaded the tablecloth, 12 tea towels and his kangaroo costume at once; it spun 'like a helicopter'; everything is still inside; vote resolves in Day 11"
+  "washing_machine": "the Pennys' own front-loader: died on Day 10 after Alfie's tidy-up (tablecloth, 12 tea towels, kangaroo costume); fixed by Dave on Day 11 (not the motor, a snapped belt, £20); one screw left over, now in Sue's spreadsheet"
  },
  "episodes": [
   {
@@ -199,10 +199,29 @@
     "C": "Launderette all week: £5 a load, Ellie carries the bags (the high-street launderette where Dave fixed 5 machines on Day 6)"
    },
    "post_uuid": "-2365631581920211603",
+   "tiktok_video_id": "7714692610849279254",
+   "votes": {
+    "A": 1,
+    "B": 0,
+    "C": 0
+   },
+   "winner": "A",
+   "posted": "2026-12-02T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 11,
+   "summary": "Vote A (1-0-0): Dave fixed the washing machine himself. Cold open, no vote recap: 'Dave's got the washing machine in bits. If it's the motor, that's £250' (title card: IS IT THE MOTOR? £20 IF IT'S NOT. £250 IF IT IS). Spoken follow ask by ~8 s: 'Follow, so you never miss a vote.' Ellie read the manual: 'Page 42. If it smells like burning, it's the motor.' Dave's sniff test: 'It smells like... beans.' Not the motor: a snapped drive belt, new belt -£20 (belt close-up showed the drum and motor pulleys). Dave: 'Fixed! And only one screw left over.' Sue: 'I'll add it to the spreadsheet.' (Belt -£20, screws left over 1, Dave's mood SMUG). Alfie's kangaroo costume came out of the hot wash shrunk ('My kangaroo costume! It's shrunk!'); Crumbs tried it on and it fits: 'He's a kanga-dog!' Fund £373.00 -> £353.00 (+£45 still pending if Ellie lasts the week). Happiness 70->75, house 55->60 (clean tea towels; beans still on the ceiling). No-phone day 4/7 survived (HUD badge DAY 5/7). New problem: Sue posted the kanga-dog in the street chat; everyone wants a photo with him at tomorrow night's street Christmas fair. Ellie pitches C: 'Wrapping is basically holding things.'",
+   "options": {
+    "A": "Sue's mince pie stall: -£25 to set up (stall + ingredients), £1 a pie, Sue bakes all night (tired)",
+    "B": "Kanga-dog photos with Alfie and Crumbs: free (no stall), £2 a go, but the fair is full of food (Crumbs risk)",
+    "C": "Ellie wraps presents: -£15 for a stall, £2 a present (no phone = free hands)"
+   },
+   "post_uuid": "1539603020814368904",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-12-02T13:00 Europe/London"
+   "posted": "2026-12-03T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -257,7 +276,11 @@
   "There are beans on the ceiling (since Day 10)",
   "Alfie's tidy-up killed the washing machine: 'Is it meant to sound like a helicopter?'",
   "Dave, the washing-machine man, asked for the manual: 'Ellie, fetch the manual.'",
-  "Ellie with no phone: 'I've got nothing else to hold.'"
+  "Ellie with no phone: 'I've got nothing else to hold.'",
+  "Dave's sniff test: 'It smells like... beans.' (the house still smells of Day 10's beans)",
+  "Dave fixed the washing machine with one screw left over; Sue: 'I'll add it to the spreadsheet.' (Dave's mood: SMUG)",
+  "Crumbs the kanga-dog: Alfie's kangaroo costume shrank in the hot wash and fits Crumbs ('It fits! He's a kanga-dog!')",
+  "Ellie: 'Wrapping is basically holding things.' (no phone = free hands)"
  ],
  "no_phone_week": {
   "start_day": 7,
@@ -267,7 +290,7 @@
   "to_ticket": 45,
   "to_jar": 45,
   "rule": "neighbours pay only if Ellie lasts all 7 days; if she fails, no concert and no £45 for the jar",
-  "status": "in progress: day 3 of 7 survived (shown in Day 10); Day 10 HUD badge says NO PHONE, DAY 4/7"
+  "status": "in progress: day 4 of 7 survived (shown in Day 11); Day 11 HUD badge says NO PHONE, DAY 5/7"
  },
  "christmas_lights_contest": {
   "prize": 100,
@@ -285,6 +308,14 @@
  "washing_machine_vote": {
   "announced_day": 10,
   "resolve_in": "Day 11",
-  "options": "A fix it (-£20 if not the motor), B new one (-£250), C launderette (£5 a load all week)"
+  "options": "A fix it (-£20 if not the motor), B new one (-£250), C launderette (£5 a load all week)",
+  "result": "Day 11: vote A (1-0-0), Dave fixed it: not the motor, a snapped belt, -£20; one screw left over; the kangaroo costume came out shrunk and now fits Crumbs"
+ },
+ "christmas_fair": {
+  "announced_day": 11,
+  "when": "the night of Day 12 (Friday), the street's Christmas fair",
+  "why": "Sue posted the kanga-dog in the street chat; everyone wants a photo with him at the fair",
+  "options": "A mince pie stall (-£25 set-up, £1 a pie, Sue bakes all night), B kanga-dog photos (free, £2 a go, Crumbs near the food stalls), C Ellie wraps presents (-£15 stall, £2 a present)",
+  "resolve_in": "Day 12"
  }
 }
