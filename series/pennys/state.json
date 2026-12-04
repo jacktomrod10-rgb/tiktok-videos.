@@ -3,22 +3,24 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 11,
- "fund": 353.0,
+ "day": 12,
+ "fund": 421.0,
  "stats": {
-  "happiness": 75,
+  "happiness": 80,
   "house": 60
  },
  "characters": {
-  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual",
-  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast; logged Dave's leftover screw in her spreadsheet (Day 11)",
-  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None. Turned out handy as Dad's assistant: reads the manual (Dave never does)",
-  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; played the kangaroo in his school play (Day 6); waiter at Café Kangaroo (Day 10); his kangaroo costume shrank in the hot wash (Day 11) and now fits Crumbs, so draw Alfie without the kangaroo ears from now on",
-  "crumbs": "the dog, has eaten three TV remotes this year; since Day 11 he wears Alfie's shrunk kangaroo costume (the 'kanga-dog': tall kangaroo ears, a pouch on his chest); Sue posted him in the street chat",
-  "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far; judged the street's Christmas lights contest (Day 9, clipboard)",
+  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual; Day 12: paid £12 for the 6 sausages Crumbs ate ('Six sausages? That dog eats better than I do.'); pitched a homemade present, a voucher: '1 x BEANS ON TOAST, LOVE, DAVE x'",
+  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast; logged Dave's leftover screw in her spreadsheet (Day 11); Day 12: counted the kanga-dog photos in a new spreadsheet column (Photos 20, Money £40, Sausages eaten 0... then 6)",
+  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Doing a sponsored no-phone week from Day 7 to Day 13: her phone is locked in the holiday jar, so draw her with hold=None. Turned out handy as Dad's assistant: reads the manual (Dave never does); Day 12: held the KANGA-DOG PHOTOS £2 A GO sign at the fair ('Everyone here has got a phone. I've got a sign.')",
+  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; played the kangaroo in his school play (Day 6); waiter at Café Kangaroo (Day 10); his kangaroo costume shrank in the hot wash (Day 11) and now fits Crumbs, so draw Alfie without the kangaroo ears from now on; Day 12: kanga-dog photo host at the fair ('He does a hop!'); asked for a real kangaroo for Christmas",
+  "crumbs": "the dog, has eaten three TV remotes this year; since Day 11 he wears Alfie's shrunk kangaroo costume (the 'kanga-dog': tall kangaroo ears, a pouch on his chest); Sue posted him in the street chat; Day 12: the sausage heist, he ate all 6 sausages off the fair's sausage stall in 10 seconds (£12) while in the kanga-dog costume; the queue filmed it and doubled",
+  "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far; judged the street's Christmas lights contest (Day 9, clipboard); first in the kanga-dog photo queue at the Christmas fair (Day 12, orange bobble hat, wellies)",
   "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
   "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8); runners-up in the lights contest with 9 glowing tablets in the window (Day 9)",
-  "washing_machine": "the Pennys' own front-loader: died on Day 10 after Alfie's tidy-up (tablecloth, 12 tea towels, kangaroo costume); fixed by Dave on Day 11 (not the motor, a snapped belt, £20); one screw left over, now in Sue's spreadsheet"
+  "washing_machine": "the Pennys' own front-loader: died on Day 10 after Alfie's tidy-up (tablecloth, 12 tea towels, kangaroo costume); fixed by Dave on Day 11 (not the motor, a snapped belt, £20); one screw left over, now in Sue's spreadsheet",
+  "sausage_stall": "the sausage stall at the street Christmas fair (sign SAUSAGES £2, red-and-white awning; non-speaking stallholder off screen); Crumbs ate all 6 sausages on Day 12, Dave paid £12",
+  "christmas_tree": "the Pennys' living-room Christmas tree (from Day 12): bare underneath, 0 presents bought, 21 days to Christmas on Day 12 (Fri 4 Dec)"
  },
  "episodes": [
   {
@@ -218,10 +220,29 @@
     "C": "Ellie wraps presents: -£15 for a stall, £2 a present (no phone = free hands)"
    },
    "post_uuid": "1539603020814368904",
+   "tiktok_video_id": "7715063432403225878",
+   "votes": {
+    "A": 0,
+    "B": 2,
+    "C": 0
+   },
+   "winner": "B",
+   "posted": "2026-12-03T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 12,
+   "summary": "Vote B (2-0-0): kanga-dog photos at the street's Christmas fair (Friday night). Cold open on the twist, no vote recap: 'Six sausages, gone in ten seconds. And the thief was dressed as a kangaroo.' (title card: DAY 12 / SAUSAGE HEIST! / 6 SAUSAGES GONE. -£12.; '6 SAUSAGES = -£12' on screen at 2.6 s, per the analytics log's ask to show the cost or twist by second 3). Spoken follow ask by ~8 s. Alfie hosted ('Kanga-dog photos! Two pounds! He does a hop!'), Ellie held the sign KANGA-DOG PHOTOS £2 A GO ('Everyone here has got a phone. I've got a sign.'), Bev first in the queue. Sue: 'Twenty photos! That's forty pounds. I'm adding a column.' (spreadsheet: Photos 20, Money £40, Sausages eaten 0). Then Crumbs smelled the sausage stall (SAUSAGES £2) and ate all 6 in 10 seconds; Alfie: 'Crumbs, no! Stay!'; Dave paid -£12: 'Six sausages? That dog eats better than I do.' The whole queue filmed the sausage heist and the queue doubled: 40 photos = £80. +£80 - £12 = +£68, fund £353.00 -> £421.00 (£579 to go; +£45 still pending if Ellie lasts the week). Happiness 75->80, house stays 60. No-phone day 5/7 survived (HUD badge DAY 6/7). New problem, at home by a bare Christmas tree: Alfie: 'Can I have a real kangaroo for Christmas?' (wish bubble: a present with kangaroo ears) Sue: 'Christmas! We haven't bought a single present!' (21 DAYS TO CHRISTMAS, PRESENTS BOUGHT: 0). Dave pitches C: 'Pick C. I do a lovely beans on toast voucher.'",
+   "options": {
+    "A": "Normal presents: -£80, everyone happy (happiness up)",
+    "B": "Secret Santa: one £10 present each, -£40",
+    "C": "Homemade presents only: free, total chaos (Dave's beans on toast voucher)"
+   },
+   "post_uuid": "5310924707679326161",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-12-03T13:00 Europe/London"
+   "posted": "2026-12-04T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -280,7 +301,13 @@
   "Dave's sniff test: 'It smells like... beans.' (the house still smells of Day 10's beans)",
   "Dave fixed the washing machine with one screw left over; Sue: 'I'll add it to the spreadsheet.' (Dave's mood: SMUG)",
   "Crumbs the kanga-dog: Alfie's kangaroo costume shrank in the hot wash and fits Crumbs ('It fits! He's a kanga-dog!')",
-  "Ellie: 'Wrapping is basically holding things.' (no phone = free hands)"
+  "Ellie: 'Wrapping is basically holding things.' (no phone = free hands)",
+  "The sausage heist: Crumbs, in the kanga-dog costume, ate all 6 sausages off the fair's stall in 10 seconds (Day 12)",
+  "Dave: 'Six sausages? That dog eats better than I do.'",
+  "Ellie with no phone: 'Everyone here has got a phone. I've got a sign.'",
+  "Sue adds a new spreadsheet column for everything",
+  "Alfie wants a real kangaroo for Christmas",
+  "Dave's homemade present: a beans on toast voucher ('LOVE, DAVE x')"
  ],
  "no_phone_week": {
   "start_day": 7,
@@ -290,7 +317,7 @@
   "to_ticket": 45,
   "to_jar": 45,
   "rule": "neighbours pay only if Ellie lasts all 7 days; if she fails, no concert and no £45 for the jar",
-  "status": "in progress: day 4 of 7 survived (shown in Day 11); Day 11 HUD badge says NO PHONE, DAY 5/7"
+  "status": "in progress: day 5 of 7 survived (shown in Day 12); Day 12 HUD badge says NO PHONE, DAY 6/7. Day 13 (Saturday) is the concert and the last day"
  },
  "christmas_lights_contest": {
   "prize": 100,
@@ -316,6 +343,13 @@
   "when": "the night of Day 12 (Friday), the street's Christmas fair",
   "why": "Sue posted the kanga-dog in the street chat; everyone wants a photo with him at the fair",
   "options": "A mince pie stall (-£25 set-up, £1 a pie, Sue bakes all night), B kanga-dog photos (free, £2 a go, Crumbs near the food stalls), C Ellie wraps presents (-£15 stall, £2 a present)",
-  "resolve_in": "Day 12"
+  "resolve_in": "Day 12",
+  "result": "Day 12: vote B (2-0-0), kanga-dog photos: 40 photos x £2 = £80; Crumbs ate 6 sausages from the sausage stall (-£12, Dave paid); net +£68; the queue filmed the sausage heist and doubled"
+ },
+ "christmas_presents": {
+  "announced_day": 12,
+  "why": "Alfie asked for a real kangaroo for Christmas; Sue realised they haven't bought a single present (21 days to Christmas on Day 12)",
+  "options": "A normal presents (-£80, everyone happy), B Secret Santa (one £10 present each, -£40), C homemade presents only (free, total chaos; Dave offers a beans on toast voucher)",
+  "resolve_in": "Day 13 (Saturday, also Ellie's concert night and the last day of her no-phone week: the street pays £45 for the ticket and £45 into the jar if she lasts)"
  }
 }
