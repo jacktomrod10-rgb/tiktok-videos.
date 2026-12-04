@@ -22,7 +22,7 @@ Take the first unticked topic. When it's scheduled, tick it like this:
 - [x] toilet-siphon — How a toilet flush actually works (the siphon)  (2026-12-01 · #15 · uuid 6909363090331880692, long 73 s, 19:00 post; bucket fast vs slow from 3.3 s; follow ask on screen at about 8–11.5 s plus spoken last line; A/B/C ask: where's the lid when you flush)
 - [x] ice-floats — Why ice floats, and why it matters for every lake  (2026-12-02 · #16 · uuid 1631094795691902564, long 71 s, 19:00 post; hook "Ice is bigger than the water it froze from", 9% fact by 3 s; follow ask on screen at about 8–12 s plus spoken last line; open comment ask instead of A/B/C: "Has anything ever burst in your freezer?")
 - [x] contactless — How contactless payment works in under a second  (2026-12-03 · #17 · uuid 5030060784409593793, long 66 s, 19:00 post; hook "Your contactless card has no battery", "the card machine powers it" from about 3 s; follow ask on screen at about 8–12 s plus spoken last line; open comment ask: "What's the oddest thing you've ever paid for with a tap?")
-- [ ] pen-lid-hole — Why pen lids have a hole in the top
+- [x] pen-lid-hole — Why pen lids have a hole in the top  (2026-12-04 · #18 · uuid -6109175520920187824, long 69 s, 19:00 post; hook "That hole in your pen lid isn't for the ink", "It's a breathing hole" from about 3.4 s with air puffing from the hole from 0 s; follow ask on screen at about 8–11.5 s plus spoken last line; open comment ask from viewers' homes: "Grab the nearest pen. Does its lid have a hole?")
 - [ ] smoke-alarm — How a smoke alarm "smells" smoke
 - [ ] trolley-lock — How supermarket trolleys know to lock at the car park edge
 - [ ] lift-counterweight — Why lifts have a counterweight
