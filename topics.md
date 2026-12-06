@@ -25,9 +25,24 @@ Take the first unticked topic. When it's scheduled, tick it like this:
 - [x] pen-lid-hole — Why pen lids have a hole in the top  (2026-12-04 · #18 · uuid -6109175520920187824, long 69 s, 19:00 post; hook "That hole in your pen lid isn't for the ink", "It's a breathing hole" from about 3.4 s with air puffing from the hole from 0 s; follow ask on screen at about 8–11.5 s plus spoken last line; open comment ask from viewers' homes: "Grab the nearest pen. Does its lid have a hole?")
 - [x] smoke-alarm — How a smoke alarm "smells" smoke  (2026-12-05 · #19 · uuid 6488500643462990624, long 71 s, 19:00 post; hook "Many smoke alarms are a tiny bit radioactive. On purpose.", "A TINY BIT RADIOACTIVE" on screen from 0 s with a radiation sign, spoken by about 2.5 s, americium "made in nuclear reactors" from about 5 s; both mechanisms shown working (ions between plates, smoke blocking them; light beam scattered onto the sensor); follow ask on screen at about 7.6–12.3 s plus spoken last line; open comment ask from viewers' homes: "Has burnt toast ever set off your smoke alarm?")
 - [x] trolley-lock — How supermarket trolleys know to lock at the car park edge  (2026-12-06 · #20 · uuid 2874715819180508399, long 65 s, 19:00 post; hook "Some supermarket trolleys are built to go round in circles." with a trolley circling from 0 s, magnet strip and two wheels locking at 30° by about 7.5 s; both kinds shown working (mechanical magnet castors that unlock when rolled back; buried wire, coil, motor and brake band, unlocked by a staff remote); comment question on screen at about 4.4–7.6 s plus spoken near the end ("Has a trolley ever locked up on you?"); follow ask on screen at about 8.4–12.4 s plus spoken last line)
-- [ ] lift-counterweight — Why lifts have a counterweight
+- [~] lift-counterweight — Why lifts have a counterweight  (claimed 2026-12-06 for 07:00 on 7 Dec)
 - [ ] radiator-valve — How a radiator valve (TRV) controls the room with no electricity
 - [ ] kettle-switch — How a kettle knows to switch itself off
 - [ ] non-stick — How non-stick pans stop food sticking
 - [ ] window-hole — The tiny hole in aeroplane windows
 - [ ] zebra-crossing — Why crossings, roads and signs use the colours they do
+- [ ] u-bend — Why the pipe under your sink has a U-bend (a plug of water blocks the smells)
+- [ ] tape-measure-hook — Why the hook on a tape measure is loose (it measures inside and outside)
+- [ ] ring-pull — How a drink can's ring pull opens it with a lever
+- [ ] jar-lid-button — The pop-up button on jar lids (a vacuum seal you can see)
+- [ ] bike-freewheel — Why bike pedals stay still when you freewheel (the ratchet inside the hub)
+- [ ] can-opener — How a tin opener cuts a lid (a cutting wheel and a toothed drive wheel)
+- [ ] velcro — How Velcro grips (hooks and loops, inspired by burrs on a dog's fur)
+- [ ] water-tower — Why water towers are so high (height gives the pressure)
+- [ ] revolving-door — Why big buildings use revolving doors (they stop the draught)
+- [ ] escalator — How escalator steps fold flat at the top and bottom
+- [ ] whistle-pea — Why some whistles have a little ball inside (it makes the trill)
+- [ ] spirit-level — How a spirit level's bubble shows what's level
+- [ ] umbrella — How an umbrella opens and locks (the runner, ribs and stretchers)
+- [ ] road-camber — Why roads are higher in the middle (rain runs off)
+- [ ] stapler-plate — Why staplers have a twisting plate underneath (for temporary pins)

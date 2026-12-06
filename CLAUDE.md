@@ -15,7 +15,7 @@ $25 a month pays for Metricool's paid plan (the owner subscribed to Starter on 2
   (about 30–45 s) are fine, and so are videos over a minute. Pick what suits the topic: a single fast fact can be
   short; a topic with enough for a minute should run over 62 s so it can earn later.
 
-Every decision serves this: hooks and retention that win followers, one strong video a day in each series,
+Every decision serves this: hooks and retention that win followers, four strong videos a day (three explainers and The Pennys),
 and nothing that risks the account (no fake engagement, no rewards for likes or follows, no copied content,
 and keep the AI disclosure). Report progress towards 10k followers and 100k views in 30 days when the
 analytics log shows it.
@@ -28,7 +28,7 @@ analytics log shows it.
 | Public file URL | `https://raw.githubusercontent.com/jacktomrod10-rgb/tiktok-videos./main/videos/<file>.mp4` |
 | Metricool | brand/blogId `8305380`, timezone `Europe/London`, TikTok account linked (jackrodgers102) |
 | Metricool plan | **Starter (paid) since 24 Nov 2026**: no monthly post cap (Metricool's fair-use policy applies). Before that: Free, 20 posts a month |
-| Post times | **Two explainers a day** (owner, 30 Nov 2026): **07:00** and **19:00 Europe/London**. The **morning run** (09:43, "Daily TikTok video") makes the **19:00** video, same day as the run (if it's already within 30 min of the slot or past it, use one hour from now). The **midday run** (12:17, "Daily TikTok video (7am explainer)") makes the **next morning's 07:00** video. Before scheduling, each run checks Metricool for a post already in its slot and stops if one is there, so a slot never gets two. History: a 16:00 second run (24 Nov) was paused on 25 Nov after the four short videos of 24 Nov got 3–4 views each; the owner asked for two a day again on 30 Nov |
+| Post times | **Four videos a day in total** (owner, 6 Dec 2026): explainers at **07:00, 16:00 and 19:00 Europe/London**, and The Pennys at 13:00. Explainer runs: **09:43** ("Daily TikTok video") makes the **19:00** video the same day; **12:17** ("Daily TikTok video (7am explainer)") makes the **next morning's 07:00** video; **13:29** ("Daily TikTok video (4pm explainer)") makes the **16:00** video the same day. If a same-day run is already within 30 min of its slot or past it, use one hour from now. Before scheduling, each run checks Metricool for a post already in its slot and stops if one is there, so a slot never gets two. History: a 16:00 run (24 Nov) was paused on 25 Nov after the four short videos of 24 Nov got 3–4 views each (short length, not the time slot, was the likely cause); two a day from 30 Nov; four a day from 7 Dec |
 | Posting route | **Metricool only.** The Chrome / TikTok Studio route is retired (24 Nov 2026): the format tests posted that way showed 0 views after several hours. Don't use it unless the owner asks |
 | Voice | Kokoro `bm_george` (British male, chosen by the owner), set in `studio/kit.py` |
 | Stats (optional) | Windsor connector `tiktok_organic`, account `_000od0_ziCgbX4rS4Lw3KlPBn_Doym-UYGw` (read-only) |
@@ -37,8 +37,11 @@ analytics log shows it.
 
 1. **Set up.** `pip install --break-system-packages -q kokoro-onnx soundfile`. Voice models download
    automatically from GitHub on first use. Work from the repo root.
-2. **Pick the topic.** First unticked line in `topics.md`. Episode number = number of ticked topics that were
-   actually posted (ignore lines marked `NOT POSTED` or `SKIPPED`) + 1.
+2. **Pick and claim the topic.** Pull main, then take the first `- [ ]` line in `topics.md`. Lines marked `- [~]` are
+   claimed by another explainer run: skip them. Claim yours straight away so two runs never make the same topic:
+   change it to `- [~]`, add `(claimed <date> for <slot>)`, commit and push before researching. If the run stops
+   without posting, set it back to `- [ ]` and push. Episode number = number of ticked topics that were actually
+   posted (ignore lines marked `NOT POSTED` or `SKIPPED`) + number of `[~]` lines above yours + 1.
 3. **Research.** Look up every factual claim you plan to use (WebSearch/WebFetch). Each claim needs one
    primary/official source or two independent reputable ones. Drop any claim you can't verify. If the
    topic doesn't hold up, mark it `[x] SKIPPED: reason` and take the next one. Save the sources to
@@ -80,7 +83,7 @@ analytics log shows it.
     ```json
     {"autoPublish": true, "descendants": [], "draft": false, "firstCommentText": "", "hasNotReadNotes": false,
      "media": ["<raw URL>"], "mediaAltText": [], "providers": [{"network": "tiktok"}],
-     "publicationDate": {"dateTime": "<YYYY-MM-DD>T19:00:00 (7am run: <next day>T07:00:00)", "timezone": "Europe/London"},
+     "publicationDate": {"dateTime": "<YYYY-MM-DD>T19:00:00 (4pm run: T16:00:00; 7am run: <next day>T07:00:00)", "timezone": "Europe/London"},
      "shortener": false, "smartLinkData": {"ids": []}, "videoCoverMilliseconds": 1500,
      "text": "<hook sentence>. <question for comments>? #howitworks #everydaygenius #<topic> #<topic> #learnontiktok · AI voiceover",
      "tiktokData": {"disableComment": false, "disableDuet": false, "disableStitch": false,
@@ -94,15 +97,16 @@ analytics log shows it.
     - **Plan:** the account has been on Metricool Starter (no monthly post cap) since 24 Nov 2026, so there's no
       20-a-month count any more. If Metricool returns a plan or post-limit error, the plan may have lapsed: don't
       retry, and tell the owner.
-11. **Log it.** Tick the topic in `topics.md` with the date, episode number and Metricool `uuid`. Commit and push.
-12. **Tell the owner.** `SendUserMessage`: the title, the post time ("posts at 19:00", or "posts at 07:00 tomorrow"), the Metricool `plannerUrl`, and a note
+11. **Log it.** Tick the topic in `topics.md` (`[~]` → `[x]`, dropping the claim note) with the date, post time, episode number
+    and Metricool `uuid`. Commit and push.
+12. **Tell the owner.** `SendUserMessage`: the title, the post time ("posts at 19:00", "posts at 16:00", or "posts at 07:00 tomorrow"), the Metricool `plannerUrl`, and a note
     that they can delete it there before then if they don't like it. Then `SendUserFile` the mp4.
     If anything failed, post nothing broken: send one message saying what failed and what's needed.
 
 ## The Pennys (second series on this account)
 
 A separate daily run makes the interactive family series at 13:00; its instructions are in
-`series/pennys/SERIES.md`. The explainers post at 07:00 and 19:00, so they don't clash. Don't edit `series/` from
+`series/pennys/SERIES.md`. The explainers post at 07:00, 16:00 and 19:00, so they don't clash. Don't edit `series/` from
 the explainer run.
 
 ## Content rules
@@ -112,8 +116,11 @@ the explainer run.
 - Avoid: medical or health advice, financial or investment advice, politics, news, crime, anything about
   real private individuals, and dangerous "how to" content (no DIY electrics instructions etc.).
 - No superlatives ("the safest", "the first") unless a source says so explicitly.
-- Vary the hooks and the scene layouts from day to day, so the feed doesn't look templated.
-- When fewer than 5 topics are left unticked, research and append 10 new ones that fit these rules.
+- Vary the hooks and the scene layouts from video to video (three explainers a day now), so the feed doesn't look
+  templated.
+- When fewer than 9 topics are left unticked, research and append 15 new ones that fit these rules (at three a day
+  the queue empties fast). Favour objects whose trick the camera can show working; the analytics log found these
+  hold viewers better than invisible electronics.
 
 ## Analytics (handled elsewhere, don't run your own)
 
