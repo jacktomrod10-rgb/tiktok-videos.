@@ -3,28 +3,30 @@
  "goal": 1000,
  "days": 30,
  "destination": "Australia (3 weeks); the £1,000 is the deposit, due in 30 days",
- "day": 14,
- "fund": 496.0,
+ "day": 15,
+ "fund": 516.0,
  "stats": {
-  "happiness": 80,
-  "house": 50
+  "happiness": 85,
+  "house": 65
  },
  "characters": {
-  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual; Day 12: paid £12 for the 6 sausages Crumbs ate ('Six sausages? That dog eats better than I do.'); pitched a homemade present, a voucher: '1 x BEANS ON TOAST, LOVE, DAVE x'; Day 13: finished his homemade present first (a beans on toast voucher, 10 seconds); Crumbs ate it ('Crumbs ate my present! To be fair, it was food.'); pitched C, the cuddly-toy double ('A cuddly toy never ate my voucher.'); Day 14: took the £50 for the stunt double ('Fifty pounds, and it didn't even blink!'); pitched C, Alfie pays the £20 back with chores ('What's the worst that could happen?'), and Ellie reminded him of the 12 tea towels",
-  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast; logged Dave's leftover screw in her spreadsheet (Day 11); Day 12: counted the kanga-dog photos in a new spreadsheet column (Photos 20, Money £40, Sausages eaten 0... then 6); Day 13: homemade present, a calendar where every month's a spreadsheet (January 2027: Beans £4, Hols £1,000, Screws 1); unlocked the jar at hour 168; Day 14: counted the jar after the advert: £496, not £516, and found Alfie's IOU ('There's an IOU in here!'); pitched B, cancel Kevin ('It's the holiday jar, Alfie!')",
-  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Did a sponsored no-phone week from Day 7 to Day 13 and finished it (hour 168, 7pm on Day 13): her phone is back, so draw her with hold='phone' again from Day 13 on; the street paid her concert ticket and she went (Day 13). Turned out handy as Dad's assistant: reads the manual (Dave never does); Day 12: held the KANGA-DOG PHOTOS £2 A GO sign at the fair ('Everyone here has got a phone. I've got a sign.'); Day 13: 'Great. Now the beans on the ceiling are sparkly.'; got her phone back to 312 messages and the sausage heist at 12,000 views: 'One week without my phone, and the dog's more famous than me!'; Day 14: 'Great. Now a toy's more famous than me.' (Fame league: 1. Crumbs, 12,000 views; 2. the toy, 1 advert; 3. Ellie, 0); 'Dad. Twelve tea towels.'",
-  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; played the kangaroo in his school play (Day 6); waiter at Café Kangaroo (Day 10); his kangaroo costume shrank in the hot wash (Day 11) and now fits Crumbs, so draw Alfie without the kangaroo ears from now on; Day 12: kanga-dog photo host at the fair ('He does a hop!'); asked for a real kangaroo for Christmas; Day 13: made a cardboard glitter kangaroo and the glitter tub went off (glitter everywhere, even on the ceiling beans); pitched B, sausage training ('Pick B! I'll train him. Crumbs, sit!', Crumbs hopped instead); Day 14: took £20 cash from the holiday jar and adopted a kangaroo from the zoo, Kevin (adoption certificate with his photo, 'ADOPTED BY: ALFIE PENNY'), leaving an IOU in the jar ('IOU £20, LOVE, ALFIE x'); 'His name's Kevin!', 'Kevin was lonely! He needed a family!', pitched A ('Pick A! Kevin needs me!')",
-  "crumbs": "the dog, has eaten three TV remotes this year; since Day 11 he wears Alfie's shrunk kangaroo costume (the 'kanga-dog': tall kangaroo ears, a pouch on his chest); Sue posted him in the street chat; Day 12: the sausage heist, he ate all 6 sausages off the fair's sausage stall in 10 seconds (£12) while in the kanga-dog costume; the queue filmed it and doubled; Day 13: ate Dave's beans on toast voucher; the sausage heist video reached 12,000 views (more famous than Ellie); the butcher wants him in a Christmas advert on Day 14: sit next to 50 sausages without eating one; when told to sit, he hops; Day 14: wasn't in the advert after all (the cuddly-toy stunt double did it); watched the shoot with his nose squashed on the butcher's window, drooling",
+  "dave": "Dad, 41, fixes washing machines, furthest trip Skegness, moustache, blue overalls; forgot his wedding anniversary (Day 10) but remembered he made Sue beans on toast on their first date ('I remembered that. Just not the date.'); on Day 10 he finally asked for the manual; Day 12: paid £12 for the 6 sausages Crumbs ate ('Six sausages? That dog eats better than I do.'); pitched a homemade present, a voucher: '1 x BEANS ON TOAST, LOVE, DAVE x'; Day 13: finished his homemade present first (a beans on toast voucher, 10 seconds); Crumbs ate it ('Crumbs ate my present! To be fair, it was food.'); pitched C, the cuddly-toy double ('A cuddly toy never ate my voucher.'); Day 14: took the £50 for the stunt double ('Fifty pounds, and it didn't even blink!'); pitched C, Alfie pays the £20 back with chores ('What's the worst that could happen?'), and Ellie reminded him of the 12 tea towels; Day 15: amazed that Alfie read the washing-machine manual ('He read the manual! He's eight!'); pitched C, fixing the zoo's broken washing machine in exchange for free tickets ('Washing machines? That's my thing!')",
+  "sue": "Mum, 40, runs the house, the budget and the family group chat, curly red hair, glasses, pink cardigan; her first date with Dave: he made her beans on toast; logged Dave's leftover screw in her spreadsheet (Day 11); Day 12: counted the kanga-dog photos in a new spreadsheet column (Photos 20, Money £40, Sausages eaten 0... then 6); Day 13: homemade present, a calendar where every month's a spreadsheet (January 2027: Beans £4, Hols £1,000, Screws 1); unlocked the jar at hour 168; Day 14: counted the jar after the advert: £496, not £516, and found Alfie's IOU ('There's an IOU in here!'); pitched B, cancel Kevin ('It's the holiday jar, Alfie!'); Day 15: tore up Alfie's IOU after the chores ('Twenty pounds back. Goodbye, IOU!'); pitched B, save it ('Australia's full of kangaroos!')",
+  "ellie": "15, purple hoodie, long dark hair; her best friend's birthday concert is Saturday (Day 13, £45 ticket). Did a sponsored no-phone week from Day 7 to Day 13 and finished it (hour 168, 7pm on Day 13): her phone is back, so draw her with hold='phone' again from Day 13 on; the street paid her concert ticket and she went (Day 13). Turned out handy as Dad's assistant: reads the manual (Dave never does); Day 12: held the KANGA-DOG PHOTOS £2 A GO sign at the fair ('Everyone here has got a phone. I've got a sign.'); Day 13: 'Great. Now the beans on the ceiling are sparkly.'; got her phone back to 312 messages and the sausage heist at 12,000 views: 'One week without my phone, and the dog's more famous than me!'; Day 14: 'Great. Now a toy's more famous than me.' (Fame league: 1. Crumbs, 12,000 views; 2. the toy, 1 advert; 3. Ellie, 0); 'Dad. Twelve tea towels.'; Day 15: Alfie hoovered her room ('I didn't know my carpet was beige.'); on Dad's zoo-repair plan: 'Dad. It's a zoo. Think what's in that washing.'",
+  "alfie": "8, dreams of seeing a real kangaroo, spiky blond hair, green koala t-shirt; played the kangaroo in his school play (Day 6); waiter at Café Kangaroo (Day 10); his kangaroo costume shrank in the hot wash (Day 11) and now fits Crumbs, so draw Alfie without the kangaroo ears from now on; Day 12: kanga-dog photo host at the fair ('He does a hop!'); asked for a real kangaroo for Christmas; Day 13: made a cardboard glitter kangaroo and the glitter tub went off (glitter everywhere, even on the ceiling beans); pitched B, sausage training ('Pick B! I'll train him. Crumbs, sit!', Crumbs hopped instead); Day 14: took £20 cash from the holiday jar and adopted a kangaroo from the zoo, Kevin (adoption certificate with his photo, 'ADOPTED BY: ALFIE PENNY'), leaving an IOU in the jar ('IOU £20, LOVE, ALFIE x'); 'His name's Kevin!', 'Kevin was lonely! He needed a family!', pitched A ('Pick A! Kevin needs me!'); Day 15: paid back the £20 with chores (10 chores at £2): hoovered the Day 13 glitter, filled Crumbs' 14 garden holes, and did the washing without breaking the machine because he READ THE MANUAL; found the Christmas lights remote in hole 14 ('And look! The lights remote, in hole fourteen!'); the zoo invited Kevin's adopters to feed him tomorrow night (Day 16, 5pm, £15 a ticket); pitched A ('Pick A! I've waited my whole life!')",
+  "crumbs": "the dog, has eaten three TV remotes this year; since Day 11 he wears Alfie's shrunk kangaroo costume (the 'kanga-dog': tall kangaroo ears, a pouch on his chest); Sue posted him in the street chat; Day 12: the sausage heist, he ate all 6 sausages off the fair's sausage stall in 10 seconds (£12) while in the kanga-dog costume; the queue filmed it and doubled; Day 13: ate Dave's beans on toast voucher; the sausage heist video reached 12,000 views (more famous than Ellie); the butcher wants him in a Christmas advert on Day 14: sit next to 50 sausages without eating one; when told to sit, he hops; Day 14: wasn't in the advert after all (the cuddly-toy stunt double did it); watched the shoot with his nose squashed on the butcher's window, drooling; Day 15: looked guilty when Alfie dug the Christmas lights remote out of hole 14 (all 14 holes now filled in)",
   "bev": "the gardener from down the street, grey curls, orange bobble hat, green jumper, wellies; non-speaking so far; judged the street's Christmas lights contest (Day 9, clipboard); first in the kanga-dog photo queue at the Christmas fair (Day 12, orange bobble hat, wellies)",
   "launderette": "the launderette on the high street: 10 broken machines; another repairman fixed 5, Dave fixed the other 5 after the play for £20 each (non-speaking)",
   "twins": "the twins at No. 22 (non-speaking so far); their house is full of tablets (9 on screen); their washing machine's filter held 2 socks and a toy dinosaur (Day 8); runners-up in the lights contest with 9 glowing tablets in the window (Day 9)",
-  "washing_machine": "the Pennys' own front-loader: died on Day 10 after Alfie's tidy-up (tablecloth, 12 tea towels, kangaroo costume); fixed by Dave on Day 11 (not the motor, a snapped belt, £20); one screw left over, now in Sue's spreadsheet",
+  "washing_machine": "the Pennys' own front-loader: died on Day 10 after Alfie's tidy-up (tablecloth, 12 tea towels, kangaroo costume); fixed by Dave on Day 11 (not the motor, a snapped belt, £20); one screw left over, now in Sue's spreadsheet; Day 15: survived Alfie's washing (he read the manual): SPIN OK",
   "sausage_stall": "the sausage stall at the street Christmas fair (sign SAUSAGES £2, red-and-white awning; non-speaking stallholder off screen); Crumbs ate all 6 sausages on Day 12, Dave paid £12",
   "christmas_tree": "the Pennys' living-room Christmas tree (from Day 12); 21 days to Christmas on Day 12 (Fri 4 Dec); Day 13: homemade presents only: Sue's spreadsheet calendar and Alfie's cardboard glitter kangaroo (Dave's beans on toast voucher was eaten by Crumbs)",
   "butcher": "the high-street butcher (non-speaking, off screen so far); saw the sausage heist video; Day 13: offered £100 in the street chat for the kanga-dog in his Christmas advert on Day 14, one rule: no eating the sausages (a pile of 50 on a platter, film camera); would take a cuddly-toy stunt double for £50; Day 14: filmed the cuddly-toy stunt double for one hour next to the 50 sausages (sausages eaten: 0) and paid the safe £50 (Dave paid in a £50 note)",
-  "glitter": "since Day 13 there's glitter all over the living room, including on the beans on the ceiling (house 60->50)",
+  "glitter": "since Day 13 there's glitter all over the living room, including on the beans on the ceiling (house 60->50); Day 15: Alfie hoovered it all up (house 50->65 with the garden holes filled); the beans on the ceiling are still there, still sparkly",
   "cuddly_toy": "Crumbs' stunt double: a tan cuddly-toy dog in little kangaroo ears with a 'TOY' tag; Day 14: did the butcher's Christmas advert, one hour next to 50 sausages, ate none, blinked 0 times (+£50); now 2nd in Ellie's 'fame league', above Ellie",
-  "kevin": "a real kangaroo at the zoo (non-speaking, seen only in the photo on the adoption certificate: red-brown, sitting up, outback background); Alfie adopted him on Day 14 for £20 from the holiday jar; vote on Day 14: keep him, cancel, or Alfie pays it back with chores"
+  "kevin": "a real kangaroo at the zoo (non-speaking, seen only in the photo on the adoption certificate: red-brown, sitting up, outback background); Alfie adopted him on Day 14 for £20 from the holiday jar; vote on Day 14: keep him, cancel, or Alfie pays it back with chores; Day 15: kept (vote C), Alfie paid the £20 back with chores; the zoo wrote: adopters can feed their kangaroo at the zoo's Christmas evening tomorrow (Day 16), 5pm, £15 a ticket (£60 for the four of them); the zoo's washing machine is broken",
+  "zoo": "the zoo where Kevin lives (unnamed, non-speaking); its Christmas evening has fairy lights; adopters can feed their kangaroo there on Day 16 at 5pm, £15 a ticket; its washing machine (for the animals' blankets) is broken, ERR on the display",
+  "garden": "the Pennys' back garden: brick back wall with a blue door, wooden fence, lawn; Crumbs' 14 holes all filled in by Alfie on Day 15"
  },
  "episodes": [
   {
@@ -281,10 +283,29 @@
     "C": "Alfie earns the £20 back doing chores: +£20 if he finishes, but his last tidy-up killed the washing machine (risky)"
    },
    "post_uuid": "-8507913349499891854",
+   "tiktok_video_id": "7716176853836401922",
+   "votes": {
+    "A": 0,
+    "B": 0,
+    "C": 1
+   },
+   "winner": "C",
+   "posted": "2026-12-06T13:00 Europe/London",
+   "vote_rule": "most votes"
+  },
+  {
+   "day": 15,
+   "summary": "Vote C (1-0-0): Alfie paid back the £20 with chores. Cold open on the new choice with the three options on screen by ~1.5 s (the analytics log asked for the choices on screen in the first 3 s): title card DAY 15 / MEET A REAL KANGAROO? / TICKETS: £60. PICK ONE: with the A/B/C rows inside it, then the rows rise to the top; follow ask in the header by ~10 s. Alfie hopping with the zoo's letter (THE ZOO · CHRISTMAS EVENING / FEED YOUR KANGAROO / TOMORROW, 5PM / £15 A TICKET, Kevin's photo), Sue worried by the jar ('-£60?'). Alfie: 'It's Kevin! Please!' Then 'But first: this morning, you voted C'. Chore chart (ALFIE'S CHORES · £2 EACH, 10 ticks): hoovered the glitter, filled Crumbs' 14 holes, did the washing (machine: SPIN OK). Dave: 'He read the manual! He's eight!' Ellie: 'He hoovered my room. I didn't know my carpet was beige.' In the garden, Alfie dug the Christmas lights remote out of hole 14; Crumbs looked guilty. Sue tore up the IOU: 'Twenty pounds back. Goodbye, IOU!' +£20, fund £496.00 -> £516.00 (£484 to go). Happiness 80->85, house 50->65. Then the zoo's letter: adopters can feed their kangaroo tomorrow night, £15 a ticket, and the zoo's washing machine is broken. Pitches: Alfie A ('I've waited my whole life!'), Sue B ('Australia's full of kangaroos!'), Dave C ('Washing machines? That's my thing!'), Ellie: 'Dad. It's a zoo. Think what's in that washing.'",
+   "options": {
+    "A": "Everyone goes to the zoo's Christmas evening: -£60, Alfie meets and feeds Kevin (happiness up)",
+    "B": "Save it for Australia: £0, Alfie waits for the real thing (happiness down)",
+    "C": "Dad fixes the zoo's broken washing machine for free tickets: £0, but if he's slow they miss Kevin's feeding"
+   },
+   "post_uuid": "-1498090842569817279",
    "tiktok_video_id": null,
    "votes": null,
    "winner": null,
-   "posted": "2026-12-06T13:00 Europe/London"
+   "posted": "2026-12-07T13:00 Europe/London"
   }
  ],
  "narrator_voice": "bm_fable",
@@ -360,7 +381,11 @@
   "Ellie's fame league: 1. Crumbs (12,000 views), 2. the toy (1 advert), 3. Ellie (0)",
   "Alfie adopted Kevin the kangaroo with £20 from the holiday jar and left an IOU ('IOU £20, LOVE, ALFIE x')",
   "Kangaroos adopted: 1 (HUD badge)",
-  "Ellie: 'Dad. Twelve tea towels.' (Alfie's Day 10 tidy-up killed the washing machine)"
+  "Ellie: 'Dad. Twelve tea towels.' (Alfie's Day 10 tidy-up killed the washing machine)",
+  "Alfie read the manual (he's eight); Dave never does",
+  "Ellie's carpet is beige (nobody had seen it before Alfie hoovered)",
+  "Crumbs' 14 holes are filled in; the lights remote was in hole 14 (remotes still missing: 0)",
+  "Ellie on the zoo's washing machine: 'Think what's in that washing.'"
  ],
  "no_phone_week": {
   "start_day": 7,
@@ -419,6 +444,13 @@
   "announced_day": 14,
   "why": "after the advert Sue counted the jar: £496, not £516; Alfie had taken £20 and left an IOU to adopt Kevin the kangaroo at the zoo (fund 516 -> 496)",
   "options": "A keep Kevin (£20 stays gone, Alfie over the moon), B cancel him (+£20 back, Alfie heartbroken), C Alfie earns it back doing chores (+£20 if he finishes; risky: his last tidy-up on Day 10 killed the washing machine)",
-  "resolve_in": "Day 15"
+  "resolve_in": "Day 15",
+  "result": "Day 15: vote C (1-0-0), Alfie earned the £20 back with 10 chores at £2: hoovered the glitter, filled Crumbs' 14 holes, did the washing (read the manual; machine fine); found the lights remote in hole 14; Sue tore up the IOU; +£20 (496 -> 516)"
+ },
+ "zoo_vote": {
+  "announced_day": 15,
+  "why": "the zoo wrote to Kevin's adopters: feed your kangaroo at the zoo's Christmas evening tomorrow (Day 16), 5pm, £15 a ticket (£60 for the family); and the zoo's washing machine is broken",
+  "options": "A everyone goes (-£60, Alfie meets Kevin, happiness up), B save it for Australia (£0, Alfie waits for the real thing, happiness down), C Dad fixes the zoo's washing machine for free tickets (£0, but if he's slow they miss the feeding)",
+  "resolve_in": "Day 16"
  }
 }
