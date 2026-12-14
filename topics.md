@@ -41,7 +41,7 @@ Take the first unticked topic. When it's scheduled, tick it like this:
 - [~] water-tower — Why water towers are so high (height gives the pressure)  (claimed 2026-12-13 for 07:00 on 14 Dec)
 - [~] revolving-door — Why big buildings use revolving doors (they stop the draught)  (claimed 2026-12-13 for the 16:00 slot, late run: posting one hour after scheduling)
 - [~] escalator — How escalator steps fold flat at the top and bottom  (claimed 2026-12-13 for the 19:00 slot, late run: posting about one hour after scheduling)
-- [ ] whistle-pea — Why some whistles have a little ball inside (it makes the trill)
+- [~] whistle-pea — Why some whistles have a little ball inside (it makes the trill)  (claimed 2026-12-14 for the 19:00 slot)
 - [ ] spirit-level — How a spirit level's bubble shows what's level
 - [ ] umbrella — How an umbrella opens and locks (the runner, ribs and stretchers)
 - [ ] road-camber — Why roads are higher in the middle (rain runs off)
