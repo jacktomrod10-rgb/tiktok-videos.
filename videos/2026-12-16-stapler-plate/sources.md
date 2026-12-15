@@ -1,0 +1,17 @@
+# Sources: What's your stapler's second setting? (episode 41, 16 Dec 2026, 07:00)
+
+Checked 15 Dec 2026.
+
+| Claim in the video | Source(s) |
+| --- | --- |
+| The plate on a stapler's base is called the anvil and has two settings; it rotates (180°) or slides to switch between them | Wikipedia, Stapler: https://en.wikipedia.org/wiki/Stapler ("the anvil rotates or slides to change between bending the staple ends inward..."; "If rotated 180° or slid to its second position"). Staple Headquarters: https://stapleheadquarters.com/why-do-staplers-have-two-settings ("you can rotate it to change which groove the staple wire hits"). MyBinding blog on Dahle Novus staplers: https://blog.mybinding.com/three-ways-of-stapling-with-dahle-novus-staplers/ ("rotating the anvil on the base") |
+| It has two different grooves (two pairs, one under each staple leg) | Staple Headquarters (above): "you'll notice two different types of grooves". The pairs are drawn as one groove per leg, as on the anvil. |
+| The usual setting bends the legs in towards the middle and holds the stack firmly: a permanent staple | Wikipedia (above): "the legs of the staple are folded toward the center of the crossbar" (permanent). Staple Headquarters: "the legs of the staple to bend inward to hold a stack of papers firmly together". MyBinding: permanent fastening for documents you won't take apart |
+| The other setting bends the legs outwards, away from each other | Wikipedia: "the staple bends outwards instead of inwards". Staple Headquarters: "the staple's legs will splay outwards". IFLScience (quoting Popular Mechanics, 1941): https://www.iflscience.com/your-stapler-has-a-secret-second-setting-by-the-way-76522 |
+| It holds more loosely but the staple comes out as easily as a pin | Wikipedia: "more weakly secured papers but a staple that is much easier to remove"; "binds the item with relative security but is easily removed". IFLScience/Popular Mechanics 1941: the points "can be bent outward instead of inward" so they come out "as easily as a pin" |
+| ...with less damage to the paper | Staple Headquarters: "easier to remove and do less damage to the paper". MyBinding: the outward legs let you remove it with your fingers "without tearing the paper" |
+| It's called pinning, and it's for temporary fastening | Wikipedia ("To pin, the anvil slides or rotates so that the staple bends outwards"; temporary). Staple Headquarters ("the 'pinning' setting... for temporarily fastening papers"). MyBinding ("temporary pinning") |
+| A stapler patent filed in 1930 already offered clinching or pinning | Primary: US patent 2,112,941, "Stapling machine", filed 20 Oct 1930, granted 5 Apr 1938 (Weber, Boa, Pankonin; Ace Fastener Corporation): https://patents.google.com/patent/US2112941 (two anvil depressions select "a clinching, pinning, or other selected fastening configuration") |
+| Some staplers' bases swing back out of the way so staples go straight into a box or board, like a staple gun with less force (tacking) | Wikipedia: "A stapler that can tack has a base that folds back out of the way, so staples drive directly into an object... similar to the way a staple gun works, but with less force". IFLScience quoting Popular Mechanics 1941: the base is hinged to swing out of the way so staples go straight into boxes or crates. MyBinding: tacking to "a wall, corkboard" |
+
+Dropped: Wikipedia's note that some staplers bend one leg in and one out (not needed); the 1941 Popular Mechanics date (only one secondary source quoted it, so the 1930 patent is used instead).
