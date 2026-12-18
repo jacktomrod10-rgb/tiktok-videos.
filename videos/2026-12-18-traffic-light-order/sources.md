@@ -1,0 +1,19 @@
+# Sources: Why is the red light on top? (episode 44, 18 Dec 2026, 19:00)
+
+Checked 18 Dec 2026.
+
+| Claim in the video | Source(s) |
+| --- | --- |
+| Red goes at the top of a (vertical) traffic light; amber sits in the middle | Primary: Convention on Road Signs and Signals, done at Vienna, 8 November 1968, Article 23, paragraph 5: "Where the lights are arranged vertically, the red light shall be placed uppermost" and "In the three-colour system, the amber light shall be placed in the middle." English text: https://likumi.lv/ta/en/starptautiskie-ligumi/id/718-convention-on-road-signs-and-signals (UN Treaty Series vol. 1091: https://treaties.un.org/doc/Publication/UNTS/Volume%201091/volume-1091-I-16743-English.pdf) |
+| The treaty was signed in Vienna in 1968 | Same text: "DONE at Vienna this eighth day of November, one thousand nine hundred and sixty-eight" |
+| America's own rulebook agrees: red goes above yellow and green | Primary: US MUTCD 11th edition, Section 4E.04 Standard: "all signal sections that display red signal indications shall be located above" the yellow and green sections. Official state copy: Indiana MUTCD, Part 4, 11th ed.: https://www.in.gov/dA/50996effc7/IMUTCD-Part-4-11th-ed.pdf . Mirror of the national text: https://roundabout-tech.github.io/mutcd-docs/part-4e-traffic-control-signal-indications/ |
+| On a sideways (horizontal) light in America, red is always on the left | MUTCD 11th ed., Section 4E.05 Standard: "all signal sections that display red signal indications shall be located to the left of" the yellow and green sections (same two links) |
+| About 1 in 12 men and 1 in 200 women have colour vision deficiency | nidirect (UK government): https://www.nidirect.gov.uk/conditions/colour-vision-deficiency-colour-blindness ("affects about one in 12 men and one in 200 women"). US National Eye Institute: https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness ("About 1 in 12 men have color vision deficiency") |
+| The most common kind makes red and green hard to tell apart | National Eye Institute (above): "The most common type of color vision deficiency makes it hard to tell the difference between red and green." nidirect (above): most people with it "have problems distinguishing between shades of red, yellow and green" |
+| Some can only tell red and green lights apart by where they sit: red above green | Better Health Channel (Victorian Government, Australia): https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/colour-blindness ("a person may only be able to tell red and green traffic lights apart by their position (red above green)") |
+| On a dark, wet night that can be hard | Better Health Channel (above): "On a dark, wet night this may be difficult to do." |
+| In Britain, red and amber light together before green, and it still means stop | The Highway Code (GOV.UK), Light signals controlling traffic: https://www.gov.uk/guidance/the-highway-code/light-signals-controlling-traffic ("RED AND AMBER also means 'Stop'. Do not pass through or start until GREEN shows"; sequence red, red and amber, green, amber). The Vienna Convention, Art. 23, also allows amber shown with red to mean the signal is about to change |
+
+The "some see" lights and discs are an illustrative simulation of deuteranopia (Machado, Oliveira & Fernandes 2009 matrix), not what every colour-blind person sees. The video avoids saying the order was chosen *because of* colour blindness: no source checked states that as the reason.
+
+Dropped: the Tipperary Hill (Syracuse, NY) green-on-top light (well sourced, but its backstory is political and involves vandalism); Canada's shaped red/amber/green lights (no official source found); a claim that red is on top so lorries can't hide it (no reputable source found); the Vienna Convention's horizontal rule (red on the side opposite the one traffic keeps to), cut for length.
