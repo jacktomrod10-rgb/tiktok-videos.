@@ -1,0 +1,13 @@
+# Sources: How does a seatbelt know to lock? (#57, 22 Dec 2026)
+
+| Claim | Source |
+| --- | --- |
+| Yank the belt and it locks; pull gently and it pays out (a webbing-sensitive retractor must lock fast but must not lock before 51 mm of webbing under gentle pulls of 0.3 g or less) | HowStuffWorks, How Seatbelts Work: https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/seatbelt3.htm ; 49 CFR 571.209 (FMVSS 209) S4.3(j): https://www.law.cornell.edu/cfr/text/49/571.209 |
+| Inside the reel (retractor) the belt is wound on a spool with a toothed ratchet; a weighted lever on the spool (centrifugal clutch) swings outward when the spool spins fast and sends a pawl into the ratchet teeth; at low speed a spring holds the lever in | HowStuffWorks (above); patent US 5,622,327 (Indiana Mills & Manufacturing, 1997), webbing sensor "senses rapid extension of the webbing ... and locks the retractor", ratchet teeth on the spool flanges: https://patents.google.com/patent/US5622327 |
+| A second sensor reacts to the car's motion: a steel ball or a weighted pendulum moves forward when the car stops suddenly and tips a pawl into the ratchet | HowStuffWorks (pendulum, above); US 5,622,327: "The vehicle sensor is generally a metal ball which is confined within an enclosed space" (above); FMVSS 209 distinguishes retractors "sensitive to vehicle acceleration" and "sensitive to webbing withdrawal" (above) |
+| US rules: an emergency-locking retractor must lock before 25 mm of webbing pays out at 0.7 g (hard braking), and a vehicle-sensitive one must lock when tilted past 45 degrees (and not lock at 15 degrees or less) | 49 CFR 571.209 S4.3(j)(2): https://www.law.cornell.edu/cfr/text/49/571.209 ; eCFR: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.209 |
+| A spring in the retractor turns the spool to wind up slack webbing | HowStuffWorks (above); US 5,622,327 "spring cassette" driving the spool in the retract direction (above) |
+| Volvo engineer Nils Bohlin invented the three-point belt; introduced in 1959 (Volvo Amazon and PV 544, Nordic markets) | Volvo Cars press release: https://www.volvocars.com/us/media/press-releases/6F9543144E1D82E3/ ; Lemelson-MIT: https://lemelson.mit.edu/resources/nils-bohlin |
+| Volvo made Bohlin's patent available to all car makers | Volvo Cars press release (above): "Volvo immediately made Bohlin's patent available to all car makers"; Volvo Group heritage: https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html |
+
+Not used: the "switchable" child-seat locking mode on some passenger belts (kept out to avoid child-seat safety advice).
