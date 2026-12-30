@@ -1,0 +1,8 @@
+// node render.js stills t1 t2 ... | node render.js video <fps> <startFrame> <endFrame> <outdir>
+const {chromium}=require('playwright');const fs=require('fs'),{spawn}=require('child_process');
+(async()=>{const[mode,...a]=process.argv.slice(2);const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--js-flags=--max-old-space-size=6000']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('console',m=>{const s=m.text();if(!/ReadPixels|GPU stall/.test(s)){const e=s.match(/ERROR: [^\n]+/g);const L=s.match(/\n> [^\n]+/);console.log('>',e?e.slice(0,4).join(' | ')+(L?L[0].slice(0,300):''):s.slice(0,160))}});p.on('pageerror',e=>console.log('ERR',e.message,e.stack?.slice(0,400)));
+await p.goto('http://localhost:8123/index.html');await p.waitForFunction('window.ok',null,{timeout:110000});
+if(mode=='caps'){console.log((await p.evaluate('window.CH()')).map(x=>x.join('  ')).join('\n'))}
+else if(mode=='stills'){const sc=+(process.env.SCALE||.5);for(const t of a){const t0=Date.now();const d=await p.evaluate(([t,s])=>window.shot(t,.93,s),[+t,sc]);fs.writeFileSync(`out/s_${(+t).toFixed(2).padStart(5,'0')}.jpg`,Buffer.from(d.split(',')[1],'base64'));console.log(t,Date.now()-t0,'ms',JSON.stringify(await p.evaluate('window.info()')).slice(0,80))}}
+else{const[fps,f0,f1,dir]=[+a[0],+a[1],+a[2],a[3]];fs.mkdirSync(dir,{recursive:true});for(let f=f0;f<f1;f++){const fn=`${dir}/${String(f).padStart(5,'0')}.jpg`;if(fs.existsSync(fn))continue;const d=await p.evaluate(t=>window.shot(t,.97),f/fps);fs.writeFileSync(fn+'.tmp',Buffer.from(d.split(',')[1],'base64'));fs.renameSync(fn+'.tmp',fn)}}
+await b.close()})();
